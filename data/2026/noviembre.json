@@ -65,12 +65,39 @@
     "recommended_dinner": null
   },
   {
+    "menu_id": "sin_legumbres_20261102",
+    "date": "2026-11-02",
+    "menu_type": "sin_legumbres",
+    "items": [
+      "Arroz con salsa de tomate y queso",
+      "Pollo a la plancha con ensalada de tomate y aceitunas",
+      "Fruta de temporada"
+    ],
+    "is_holiday": false,
+    "holiday_description": null,
+    "recommended_dinner": null
+  },
+  {
+    "menu_id": "sin_pescado_20261102",
+    "date": "2026-11-02",
+    "menu_type": "sin_pescado",
+    "items": [
+      "Macarrones integrales con salsa de tomate y queso",
+      "Pollo a la plancha con ensalada de tomate y aceitunas",
+      "Fruta de temporada"
+    ],
+    "is_holiday": false,
+    "holiday_description": null,
+    "recommended_dinner": null
+  },
+  {
     "menu_id": "alergico_huevo_20261103",
     "date": "2026-11-03",
     "menu_type": "alergico_huevo",
     "items": [
       "Guiso de patatas a la riojana",
-      "Merluza al horno con salsa mery Zanahoria salteada",
+      "Merluza al horno con salsa mery",
+      "Zanahoria salteada",
       "Fruta de temporada"
     ],
     "is_holiday": false,
@@ -83,7 +110,8 @@
     "menu_type": "alergico_proteina_vaca_lactosa_soja",
     "items": [
       "Guiso de patata y verduras",
-      "Merluza al horno con salsa mery Zanahoria salteada",
+      "Merluza al horno con salsa mery",
+      "Zanahoria salteada",
       "Fruta de temporada"
     ],
     "is_holiday": false,
@@ -96,7 +124,8 @@
     "menu_type": "base",
     "items": [
       "Guiso de patatas a la riojana",
-      "Merluza al horno con salsa mery Zanahoria salteada",
+      "Merluza al horno con salsa mery",
+      "Zanahoria salteada",
       "Fruta de temporada"
     ],
     "is_holiday": false,
@@ -109,7 +138,8 @@
     "menu_type": "celiaco",
     "items": [
       "Guiso de patatas a la riojana",
-      "Merluza al horno con salsa mery Zanahoria salteada",
+      "Merluza al horno con salsa mery",
+      "Zanahoria salteada",
       "Fruta de temporada"
     ],
     "is_holiday": false,
@@ -122,7 +152,36 @@
     "menu_type": "sin_lactosa",
     "items": [
       "Guiso de patatas Y VERDURAS",
-      "Merluza al horno con salsa mery Zanahoria salteada",
+      "Merluza al horno con salsa mery",
+      "Zanahoria salteada",
+      "Fruta de temporada"
+    ],
+    "is_holiday": false,
+    "holiday_description": null,
+    "recommended_dinner": null
+  },
+  {
+    "menu_id": "sin_legumbres_20261103",
+    "date": "2026-11-03",
+    "menu_type": "sin_legumbres",
+    "items": [
+      "Guiso de patatas a la riojana",
+      "Merluza al horno con salsa mery",
+      "Zanahoria salteada",
+      "Fruta de temporada"
+    ],
+    "is_holiday": false,
+    "holiday_description": null,
+    "recommended_dinner": null
+  },
+  {
+    "menu_id": "sin_pescado_20261103",
+    "date": "2026-11-03",
+    "menu_type": "sin_pescado",
+    "items": [
+      "Guiso de patatas a la riojana",
+      "Pollo al horno",
+      "Zanahoria salteada",
       "Fruta de temporada"
     ],
     "is_holiday": false,
@@ -196,6 +255,32 @@
     "recommended_dinner": null
   },
   {
+    "menu_id": "sin_legumbres_20261104",
+    "date": "2026-11-04",
+    "menu_type": "sin_legumbres",
+    "items": [
+      "Crema de verduras",
+      "Tortilla francesa con ensalada de lechuga, tomate y remolacha",
+      "Yogur"
+    ],
+    "is_holiday": false,
+    "holiday_description": null,
+    "recommended_dinner": null
+  },
+  {
+    "menu_id": "sin_pescado_20261104",
+    "date": "2026-11-04",
+    "menu_type": "sin_pescado",
+    "items": [
+      "Potaje de garbanzos con verduras",
+      "Tortilla francesa con ensalada de lechuga, tomate y remolacha",
+      "Yogur"
+    ],
+    "is_holiday": false,
+    "holiday_description": null,
+    "recommended_dinner": null
+  },
+  {
     "menu_id": "alergico_huevo_20261105",
     "date": "2026-11-05",
     "menu_type": "alergico_huevo",
@@ -229,7 +314,8 @@
     "menu_type": "base",
     "items": [
       "Arroz del senyoret",
-      "Picos con hummus de garbanzos Ensalada de lechuga, tomate y queso fresco",
+      "Picos con hummus de garbanzos",
+      "Ensalada de lechuga, tomate y queso fresco",
       "Fruta de temporada"
     ],
     "is_holiday": false,
@@ -258,6 +344,34 @@
       "Arroz del senyoret",
       "Tosta de pan sin gluten con hummus de garbanzos",
       "Ensalada de lechuga y tomate",
+      "Fruta de temporada"
+    ],
+    "is_holiday": false,
+    "holiday_description": null,
+    "recommended_dinner": null
+  },
+  {
+    "menu_id": "sin_legumbres_20261105",
+    "date": "2026-11-05",
+    "menu_type": "sin_legumbres",
+    "items": [
+      "Arroz del senyoret",
+      "Tosta de pan sin gluten con jamón serrano",
+      "Ensalada de lechuga, tomate y queso fresco",
+      "Fruta de temporada"
+    ],
+    "is_holiday": false,
+    "holiday_description": null,
+    "recommended_dinner": null
+  },
+  {
+    "menu_id": "sin_pescado_20261105",
+    "date": "2026-11-05",
+    "menu_type": "sin_pescado",
+    "items": [
+      "Arroz con verduras",
+      "Picos con hummus de garbanzos",
+      "Ensalada de lechuga, tomate y queso fresco",
       "Fruta de temporada"
     ],
     "is_holiday": false,
@@ -323,6 +437,32 @@
     "items": [
       "Crema de puerros",
       "Lomo a la plancha con verduritas",
+      "Fruta de temporada"
+    ],
+    "is_holiday": false,
+    "holiday_description": null,
+    "recommended_dinner": null
+  },
+  {
+    "menu_id": "sin_legumbres_20261106",
+    "date": "2026-11-06",
+    "menu_type": "sin_legumbres",
+    "items": [
+      "Crema de puerros con galletas saladas",
+      "Lomo a la plancha con ensalada",
+      "Fruta de temporada"
+    ],
+    "is_holiday": false,
+    "holiday_description": null,
+    "recommended_dinner": null
+  },
+  {
+    "menu_id": "sin_pescado_20261106",
+    "date": "2026-11-06",
+    "menu_type": "sin_pescado",
+    "items": [
+      "Crema de puerros con galletas saladas",
+      "Longanizas al horno con verduritas",
       "Fruta de temporada"
     ],
     "is_holiday": false,
@@ -400,6 +540,34 @@
     "recommended_dinner": null
   },
   {
+    "menu_id": "sin_legumbres_20261109",
+    "date": "2026-11-09",
+    "menu_type": "sin_legumbres",
+    "items": [
+      "Arroz a la carbonara",
+      "Salmón a la plancha",
+      "Ensalada de lechuga, maíz y zanahoria",
+      "Fruta de temporada"
+    ],
+    "is_holiday": false,
+    "holiday_description": null,
+    "recommended_dinner": null
+  },
+  {
+    "menu_id": "sin_pescado_20261109",
+    "date": "2026-11-09",
+    "menu_type": "sin_pescado",
+    "items": [
+      "Espaguettis integrales a la carbonara",
+      "Tortilla francesa",
+      "Ensalada de lechuga, maíz y zanahoria",
+      "Fruta de temporada"
+    ],
+    "is_holiday": false,
+    "holiday_description": null,
+    "recommended_dinner": null
+  },
+  {
     "menu_id": "alergico_huevo_20261110",
     "date": "2026-11-10",
     "menu_type": "alergico_huevo",
@@ -433,7 +601,8 @@
     "menu_type": "base",
     "items": [
       "Arroz caldoso con pescado",
-      "Fajitas con boloñesa vegetal Ensalada de lechuga, tomate y maíz",
+      "Fajitas con boloñesa vegetal",
+      "Ensalada de lechuga, tomate y maíz",
       "Fruta de temporada"
     ],
     "is_holiday": false,
@@ -461,6 +630,34 @@
     "items": [
       "Arroz caldoso con pescado",
       "Panini con boloñesa vegetal",
+      "Ensalada de lechuga, tomate y maíz",
+      "Fruta de temporada"
+    ],
+    "is_holiday": false,
+    "holiday_description": null,
+    "recommended_dinner": null
+  },
+  {
+    "menu_id": "sin_legumbres_20261110",
+    "date": "2026-11-10",
+    "menu_type": "sin_legumbres",
+    "items": [
+      "Arroz caldoso con pescado",
+      "Tosta de pan sin gluten con jamón serrano",
+      "Ensalada de lechuga, tomate y maíz",
+      "Fruta de temporada"
+    ],
+    "is_holiday": false,
+    "holiday_description": null,
+    "recommended_dinner": null
+  },
+  {
+    "menu_id": "sin_pescado_20261110",
+    "date": "2026-11-10",
+    "menu_type": "sin_pescado",
+    "items": [
+      "Arroz caldoso con verduras",
+      "Fajitas con boloñesa vegetal",
       "Ensalada de lechuga, tomate y maíz",
       "Fruta de temporada"
     ],
@@ -539,6 +736,34 @@
     "recommended_dinner": null
   },
   {
+    "menu_id": "sin_legumbres_20261111",
+    "date": "2026-11-11",
+    "menu_type": "sin_legumbres",
+    "items": [
+      "Vichyssoise con galletas saladas",
+      "Taquitos de magro con salsa de tomate",
+      "Verduritas salteadas",
+      "Fruta de temporada"
+    ],
+    "is_holiday": false,
+    "holiday_description": null,
+    "recommended_dinner": null
+  },
+  {
+    "menu_id": "sin_pescado_20261111",
+    "date": "2026-11-11",
+    "menu_type": "sin_pescado",
+    "items": [
+      "Vichyssoise con galletas saladas",
+      "Taquitos de magro con salsa de tomate",
+      "Verduritas salteadas",
+      "Fruta de temporada"
+    ],
+    "is_holiday": false,
+    "holiday_description": null,
+    "recommended_dinner": null
+  },
+  {
     "menu_id": "alergico_huevo_20261112",
     "date": "2026-11-12",
     "menu_type": "alergico_huevo",
@@ -597,6 +822,32 @@
     "items": [
       "Patatas guisadas con carne",
       "Ensalada completa (lechuga, tomate y maíz y atún)",
+      "Fruta de temporada"
+    ],
+    "is_holiday": false,
+    "holiday_description": null,
+    "recommended_dinner": null
+  },
+  {
+    "menu_id": "sin_legumbres_20261112",
+    "date": "2026-11-12",
+    "menu_type": "sin_legumbres",
+    "items": [
+      "Patatas guisadas con carne",
+      "Ensalada completa (lechuga, tomate y maíz y atún)",
+      "Fruta de temporada"
+    ],
+    "is_holiday": false,
+    "holiday_description": null,
+    "recommended_dinner": null
+  },
+  {
+    "menu_id": "sin_pescado_20261112",
+    "date": "2026-11-12",
+    "menu_type": "sin_pescado",
+    "items": [
+      "Patatas guisadas con carne",
+      "Ensalada de lechuga, tomate y maíz",
       "Fruta de temporada"
     ],
     "is_holiday": false,
@@ -669,6 +920,32 @@
     "recommended_dinner": null
   },
   {
+    "menu_id": "sin_legumbres_20261113",
+    "date": "2026-11-13",
+    "menu_type": "sin_legumbres",
+    "items": [
+      "Cema de verduras",
+      "Lomo a la plancha y ensalada de lechuga, atún y aceitunas.",
+      "Yogur"
+    ],
+    "is_holiday": false,
+    "holiday_description": null,
+    "recommended_dinner": null
+  },
+  {
+    "menu_id": "sin_pescado_20261113",
+    "date": "2026-11-13",
+    "menu_type": "sin_pescado",
+    "items": [
+      "Lentejas con verduras",
+      "Tortilla de patatas y ensalada de lechuga y aceitunas.",
+      "Yogur"
+    ],
+    "is_holiday": false,
+    "holiday_description": null,
+    "recommended_dinner": null
+  },
+  {
     "menu_id": "alergico_huevo_20261116",
     "date": "2026-11-16",
     "menu_type": "alergico_huevo",
@@ -702,7 +979,8 @@
     "menu_type": "base",
     "items": [
       "Arroz caldoso",
-      "Picos con hummus de garbanzos Ensalada de lechuga, zanahoria y maíz",
+      "Picos con hummus de garbanzos",
+      "Ensalada de lechuga, zanahoria y maíz",
       "Fruta de temporada"
     ],
     "is_holiday": false,
@@ -730,6 +1008,34 @@
     "items": [
       "Arroz caldoso",
       "Tosta de pan sin gluten con hummus de garbanzos",
+      "Ensalada de lechuga, zanahoria y maíz",
+      "Fruta de temporada"
+    ],
+    "is_holiday": false,
+    "holiday_description": null,
+    "recommended_dinner": null
+  },
+  {
+    "menu_id": "sin_legumbres_20261116",
+    "date": "2026-11-16",
+    "menu_type": "sin_legumbres",
+    "items": [
+      "Arroz caldoso",
+      "Tosta de pan sin gluten con atún",
+      "Ensalada de lechuga, zanahoria y maíz",
+      "Fruta de temporada"
+    ],
+    "is_holiday": false,
+    "holiday_description": null,
+    "recommended_dinner": null
+  },
+  {
+    "menu_id": "sin_pescado_20261116",
+    "date": "2026-11-16",
+    "menu_type": "sin_pescado",
+    "items": [
+      "Arroz caldoso",
+      "Picos con hummus de garbanzos",
       "Ensalada de lechuga, zanahoria y maíz",
       "Fruta de temporada"
     ],
@@ -803,6 +1109,32 @@
     "recommended_dinner": null
   },
   {
+    "menu_id": "sin_legumbres_20261117",
+    "date": "2026-11-17",
+    "menu_type": "sin_legumbres",
+    "items": [
+      "Guiso de patata verduras",
+      "Huevo duro con atún y aceitunas",
+      "Fruta de temporada"
+    ],
+    "is_holiday": false,
+    "holiday_description": null,
+    "recommended_dinner": null
+  },
+  {
+    "menu_id": "sin_pescado_20261117",
+    "date": "2026-11-17",
+    "menu_type": "sin_pescado",
+    "items": [
+      "Potaje de garbanzos con verduras",
+      "Huevo duro con atún mayonesa y aceitunas",
+      "Fruta de temporada"
+    ],
+    "is_holiday": false,
+    "holiday_description": null,
+    "recommended_dinner": null
+  },
+  {
     "menu_id": "alergico_huevo_20261118",
     "date": "2026-11-18",
     "menu_type": "alergico_huevo",
@@ -868,6 +1200,32 @@
     "recommended_dinner": null
   },
   {
+    "menu_id": "sin_legumbres_20261118",
+    "date": "2026-11-18",
+    "menu_type": "sin_legumbres",
+    "items": [
+      "Sopa del puchero con arroz",
+      "Puchero valenciano",
+      "Yogur"
+    ],
+    "is_holiday": false,
+    "holiday_description": null,
+    "recommended_dinner": null
+  },
+  {
+    "menu_id": "sin_pescado_20261118",
+    "date": "2026-11-18",
+    "menu_type": "sin_pescado",
+    "items": [
+      "Sopa del puchero con fideos integrales",
+      "Puchero valenciano",
+      "Yogur"
+    ],
+    "is_holiday": false,
+    "holiday_description": null,
+    "recommended_dinner": null
+  },
+  {
     "menu_id": "alergico_huevo_20261119",
     "date": "2026-11-19",
     "menu_type": "alergico_huevo",
@@ -901,7 +1259,8 @@
     "menu_type": "base",
     "items": [
       "Crema de zanahoria y calabaza",
-      "Abadejo al horno con limón Ensalada de lechuga, espárragos y remolacha",
+      "Abadejo al horno con limón",
+      "Ensalada de lechuga, espárragos y remolacha",
       "Fruta de temporada"
     ],
     "is_holiday": false,
@@ -929,6 +1288,34 @@
     "items": [
       "Crema de zanahoria y calabaza",
       "Abadejo al horno con limón",
+      "Ensalada de lechuga, espárragos y remolacha",
+      "Fruta de temporada"
+    ],
+    "is_holiday": false,
+    "holiday_description": null,
+    "recommended_dinner": null
+  },
+  {
+    "menu_id": "sin_legumbres_20261119",
+    "date": "2026-11-19",
+    "menu_type": "sin_legumbres",
+    "items": [
+      "Crema de zanahoria y calabaza",
+      "Abadejo al horno con limón",
+      "Ensalada de lechuga, espárragos y remolacha",
+      "Fruta de temporada"
+    ],
+    "is_holiday": false,
+    "holiday_description": null,
+    "recommended_dinner": null
+  },
+  {
+    "menu_id": "sin_pescado_20261119",
+    "date": "2026-11-19",
+    "menu_type": "sin_pescado",
+    "items": [
+      "Crema de zanahoria y calabaza",
+      "Pollo al horno con limón",
       "Ensalada de lechuga, espárragos y remolacha",
       "Fruta de temporada"
     ],
@@ -970,7 +1357,8 @@
     "menu_type": "base",
     "items": [
       "Hervido de judía verde, patata y cebolla",
-      "Hamburguesa a la plancha Ensalada de lechuga, tomate y queso fresco",
+      "Hamburguesa a la plancha",
+      "Ensalada de lechuga, tomate y queso fresco",
       "Fruta de temporada"
     ],
     "is_holiday": false,
@@ -999,6 +1387,34 @@
       "Hervido de judía verde, patata y cebolla",
       "Hamburguesa a la plancha",
       "Ensalada de lechuga y tomate",
+      "Fruta de temporada"
+    ],
+    "is_holiday": false,
+    "holiday_description": null,
+    "recommended_dinner": null
+  },
+  {
+    "menu_id": "sin_legumbres_20261120",
+    "date": "2026-11-20",
+    "menu_type": "sin_legumbres",
+    "items": [
+      "Hervido de patata y cebolla",
+      "Hamburguesa de pollo a la plancha",
+      "Ensalada de lechuga, tomate y queso fresco",
+      "Fruta de temporada"
+    ],
+    "is_holiday": false,
+    "holiday_description": null,
+    "recommended_dinner": null
+  },
+  {
+    "menu_id": "sin_pescado_20261120",
+    "date": "2026-11-20",
+    "menu_type": "sin_pescado",
+    "items": [
+      "Hervido de judía verde, patata y cebolla",
+      "Hamburguesa a la plancha",
+      "Ensalada de lechuga, tomate y queso fresco",
       "Fruta de temporada"
     ],
     "is_holiday": false,
@@ -1040,7 +1456,8 @@
     "items": [
       "Lentejas con verduras",
       "Cabeza de lomo a la plancha con patatas fritas",
-      "INFANTIL: Lomo adobado Ensalada de lechuga y tomate",
+      "INFANTIL: Lomo adobado",
+      "Ensalada de lechuga y tomate",
       "Fruta de temporada"
     ],
     "is_holiday": false,
@@ -1065,6 +1482,35 @@
     "menu_id": "sin_lactosa_20261123",
     "date": "2026-11-23",
     "menu_type": "sin_lactosa",
+    "items": [
+      "Lentejas con verduras",
+      "Cabeza de lomo a la plancha",
+      "Ensalada de lechuga y tomate",
+      "Fruta de temporada"
+    ],
+    "is_holiday": false,
+    "holiday_description": null,
+    "recommended_dinner": null
+  },
+  {
+    "menu_id": "sin_legumbres_20261123",
+    "date": "2026-11-23",
+    "menu_type": "sin_legumbres",
+    "items": [
+      "Crema de verduras",
+      "Cabeza de lomo a la plancha",
+      "INFANTIL: Lomo adobado",
+      "Ensalada de lechuga y tomate",
+      "Fruta de temporada"
+    ],
+    "is_holiday": false,
+    "holiday_description": null,
+    "recommended_dinner": null
+  },
+  {
+    "menu_id": "sin_pescado_20261123",
+    "date": "2026-11-23",
+    "menu_type": "sin_pescado",
     "items": [
       "Lentejas con verduras",
       "Cabeza de lomo a la plancha",
@@ -1146,6 +1592,34 @@
     "recommended_dinner": null
   },
   {
+    "menu_id": "sin_legumbres_20261124",
+    "date": "2026-11-24",
+    "menu_type": "sin_legumbres",
+    "items": [
+      "Guisado de carne con patatas",
+      "Tosta de pan sin gluten con atún",
+      "Ensalada de lechuga, tomate y remolacha",
+      "Lácteo"
+    ],
+    "is_holiday": false,
+    "holiday_description": null,
+    "recommended_dinner": null
+  },
+  {
+    "menu_id": "sin_pescado_20261124",
+    "date": "2026-11-24",
+    "menu_type": "sin_pescado",
+    "items": [
+      "Guisado de carne con patatas",
+      "Milhojas de boloñesa vegetal",
+      "Ensalada de lechuga, tomate y remolacha",
+      "Lácteo"
+    ],
+    "is_holiday": false,
+    "holiday_description": null,
+    "recommended_dinner": null
+  },
+  {
     "menu_id": "alergico_huevo_20261125",
     "date": "2026-11-25",
     "menu_type": "alergico_huevo",
@@ -1211,12 +1685,39 @@
     "recommended_dinner": null
   },
   {
+    "menu_id": "sin_legumbres_20261125",
+    "date": "2026-11-25",
+    "menu_type": "sin_legumbres",
+    "items": [
+      "Arroz al horno, sin morcilla ni garbanzos",
+      "Ensalada completa (Lechuga atún, tomate, aceitunas y huevo duro)",
+      "Fruta de temporada"
+    ],
+    "is_holiday": false,
+    "holiday_description": null,
+    "recommended_dinner": null
+  },
+  {
+    "menu_id": "sin_pescado_20261125",
+    "date": "2026-11-25",
+    "menu_type": "sin_pescado",
+    "items": [
+      "Arroz al horno",
+      "Ensalada completa (Lechuga atún, tomate, aceitunas y huevo duro)",
+      "Fruta de temporada"
+    ],
+    "is_holiday": false,
+    "holiday_description": null,
+    "recommended_dinner": null
+  },
+  {
     "menu_id": "alergico_huevo_20261126",
     "date": "2026-11-26",
     "menu_type": "alergico_huevo",
     "items": [
       "Pasta sin huevo a la carbonara",
-      "Merluza a la plancha con salsa verde (aceite, ajo y perejil)",
+      "Merluza a la plancha con salsa verde",
+      "(aceite, ajo y perejil)",
       "Ensalada de lechuga, tomate y maíz",
       "Fruta de temporada"
     ],
@@ -1230,7 +1731,8 @@
     "menu_type": "alergico_proteina_vaca_lactosa_soja",
     "items": [
       "Arroz con salsa de tomate",
-      "Merluza a la plancha con salsa verde (aceite, ajo y perejil)",
+      "Merluza a la plancha con salsa verde",
+      "(aceite, ajo y perejil)",
       "Ensalada de lechuga, tomate y maíz",
       "Fruta de temporada"
     ],
@@ -1244,7 +1746,8 @@
     "menu_type": "base",
     "items": [
       "Macarrones integrales a la carbonara",
-      "Merluza a la plancha con salsa verde (aceite, ajo y perejil)",
+      "Merluza a la plancha con salsa verde",
+      "(aceite, ajo y perejil)",
       "Ensalada de lechuga, tomate y maíz",
       "Fruta de temporada"
     ],
@@ -1258,7 +1761,8 @@
     "menu_type": "celiaco",
     "items": [
       "Pasta sin gluten a la carbonara",
-      "Merluza a la plancha con salsa verde (aceite, ajo y perejil)",
+      "Merluza a la plancha con salsa verde",
+      "(aceite, ajo y perejil)",
       "Ensalada de lechuga, tomate y maíz",
       "Fruta de temporada"
     ],
@@ -1272,7 +1776,37 @@
     "menu_type": "sin_lactosa",
     "items": [
       "Macarrones integrales consalsa de tomate",
-      "Merluza a la plancha con salsa verde (aceite, ajo y perejil)",
+      "Merluza a la plancha con salsa verde",
+      "(aceite, ajo y perejil)",
+      "Ensalada de lechuga, tomate y maíz",
+      "Fruta de temporada"
+    ],
+    "is_holiday": false,
+    "holiday_description": null,
+    "recommended_dinner": null
+  },
+  {
+    "menu_id": "sin_legumbres_20261126",
+    "date": "2026-11-26",
+    "menu_type": "sin_legumbres",
+    "items": [
+      "Arroz a la carbonara",
+      "Merluza a la plancha con salsa verde",
+      "(aceite, ajo y perejil)",
+      "Ensalada de lechuga, tomate y maíz",
+      "Fruta de temporada"
+    ],
+    "is_holiday": false,
+    "holiday_description": null,
+    "recommended_dinner": null
+  },
+  {
+    "menu_id": "sin_pescado_20261126",
+    "date": "2026-11-26",
+    "menu_type": "sin_pescado",
+    "items": [
+      "Macarrones integrales a la carbonara",
+      "Lomo a la plancha",
       "Ensalada de lechuga, tomate y maíz",
       "Fruta de temporada"
     ],
@@ -1351,6 +1885,34 @@
     "recommended_dinner": null
   },
   {
+    "menu_id": "sin_legumbres_20261127",
+    "date": "2026-11-27",
+    "menu_type": "sin_legumbres",
+    "items": [
+      "Crema de verduras con galletas saladas",
+      "Tortilla francesa con queso",
+      "Verduritas salteadas",
+      "Fruta de temporada"
+    ],
+    "is_holiday": false,
+    "holiday_description": null,
+    "recommended_dinner": null
+  },
+  {
+    "menu_id": "sin_pescado_20261127",
+    "date": "2026-11-27",
+    "menu_type": "sin_pescado",
+    "items": [
+      "Crema de verduras con galletas saladas",
+      "Tortilla francesa con queso",
+      "Verduritas salteadas",
+      "Fruta de temporada"
+    ],
+    "is_holiday": false,
+    "holiday_description": null,
+    "recommended_dinner": null
+  },
+  {
     "menu_id": "alergico_huevo_20261130",
     "date": "2026-11-30",
     "menu_type": "alergico_huevo",
@@ -1384,7 +1946,8 @@
     "menu_type": "base",
     "items": [
       "Espaguettis integrales a la boloñesa",
-      "Fajitas con boloñesa vegetal Ensalada de lechuga, tomate y queso fresco",
+      "Fajitas con boloñesa vegetal",
+      "Ensalada de lechuga, tomate y queso fresco",
       "Fruta de temporada"
     ],
     "is_holiday": false,
@@ -1413,6 +1976,34 @@
       "Espaguettis integrales a la boloñesa",
       "Panini de boloñesa vegetal con soja texturizada",
       "Ensalada de lechuga y tomate",
+      "Fruta de temporada"
+    ],
+    "is_holiday": false,
+    "holiday_description": null,
+    "recommended_dinner": null
+  },
+  {
+    "menu_id": "sin_legumbres_20261130",
+    "date": "2026-11-30",
+    "menu_type": "sin_legumbres",
+    "items": [
+      "Arroz con salsa de tomate",
+      "Tosta de pan sin gluten con atún y queso",
+      "Ensalada de lechuga y tomate",
+      "Fruta de temporada"
+    ],
+    "is_holiday": false,
+    "holiday_description": null,
+    "recommended_dinner": null
+  },
+  {
+    "menu_id": "sin_pescado_20261130",
+    "date": "2026-11-30",
+    "menu_type": "sin_pescado",
+    "items": [
+      "Espaguettis integrales a la boloñesa",
+      "Fajitas con boloñesa vegetal",
+      "Ensalada de lechuga, tomate y queso fresco",
       "Fruta de temporada"
     ],
     "is_holiday": false,

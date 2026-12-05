@@ -5,7 +5,22 @@
     "menu_type": "alergico_huevo",
     "items": [
       "Potaje de garbanzos",
-      "Merluza al horno con salsa mery Zanahoria salteada",
+      "Merluza al horno con salsa mery",
+      "Zanahoria salteada",
+      "Fruta de temporada"
+    ],
+    "is_holiday": false,
+    "holiday_description": null,
+    "recommended_dinner": null
+  },
+  {
+    "menu_id": "alergico_proteina_vaca_lactosa_soja_20261201",
+    "date": "2026-12-01",
+    "menu_type": "alergico_proteina_vaca_lactosa_soja",
+    "items": [
+      "Potaje de garbanzos",
+      "Merluza al horno con salsa mery",
+      "Zanahoria salteada",
       "Fruta de temporada"
     ],
     "is_holiday": false,
@@ -18,7 +33,8 @@
     "menu_type": "base",
     "items": [
       "Potaje de garbanzos",
-      "Merluza al horno con salsa mery Zanahoria salteada",
+      "Merluza al horno con salsa mery",
+      "Zanahoria salteada",
       "Fruta de temporada"
     ],
     "is_holiday": false,
@@ -26,9 +42,9 @@
     "recommended_dinner": null
   },
   {
-    "menu_id": "celiaco_sin_legumbres_20261201",
+    "menu_id": "celiaco_20261201",
     "date": "2026-12-01",
-    "menu_type": "celiaco_sin_legumbres",
+    "menu_type": "celiaco",
     "items": [
       "Potaje de garbanzos",
       "Merluza al horno con salsa mery",
@@ -96,6 +112,20 @@
     "recommended_dinner": null
   },
   {
+    "menu_id": "alergico_proteina_vaca_lactosa_soja_20261202",
+    "date": "2026-12-02",
+    "menu_type": "alergico_proteina_vaca_lactosa_soja",
+    "items": [
+      "Hervido de judías, patata y cebolla",
+      "Cabeza de lomo a la plancha",
+      "Ensalada de lechuga, huevo duro y remolacha",
+      "Fruta de temporada"
+    ],
+    "is_holiday": false,
+    "holiday_description": null,
+    "recommended_dinner": null
+  },
+  {
     "menu_id": "base_20261202",
     "date": "2026-12-02",
     "menu_type": "base",
@@ -111,9 +141,9 @@
     "recommended_dinner": null
   },
   {
-    "menu_id": "celiaco_sin_legumbres_20261202",
+    "menu_id": "celiaco_20261202",
     "date": "2026-12-02",
-    "menu_type": "celiaco_sin_legumbres",
+    "menu_type": "celiaco",
     "items": [
       "Hervido de judías, patata y cebolla",
       "Cabeza de lomo a la plancha",
@@ -181,12 +211,27 @@
     "recommended_dinner": null
   },
   {
+    "menu_id": "alergico_proteina_vaca_lactosa_soja_20261203",
+    "date": "2026-12-03",
+    "menu_type": "alergico_proteina_vaca_lactosa_soja",
+    "items": [
+      "Arroz a la milanesa",
+      "Tosta de pan sin gluten con hummus de garbanzos",
+      "Ensalada de tomate y zanahoria",
+      "Fruta de temporada"
+    ],
+    "is_holiday": false,
+    "holiday_description": null,
+    "recommended_dinner": null
+  },
+  {
     "menu_id": "base_20261203",
     "date": "2026-12-03",
     "menu_type": "base",
     "items": [
       "Arroz a la milanesa",
-      "Picos con hummus de garbanzos Ensalada de tomate, zanahoria y queso fresco",
+      "Picos con hummus de garbanzos",
+      "Ensalada de tomate, zanahoria y queso fresco",
       "Yogur"
     ],
     "is_holiday": false,
@@ -194,9 +239,9 @@
     "recommended_dinner": null
   },
   {
-    "menu_id": "celiaco_sin_legumbres_20261203",
+    "menu_id": "celiaco_20261203",
     "date": "2026-12-03",
-    "menu_type": "celiaco_sin_legumbres",
+    "menu_type": "celiaco",
     "items": [
       "Arroz a la milanesa",
       "Tosta de pan sin gluten con hummus de garbanzos",
@@ -264,6 +309,20 @@
     "recommended_dinner": null
   },
   {
+    "menu_id": "alergico_proteina_vaca_lactosa_soja_20261204",
+    "date": "2026-12-04",
+    "menu_type": "alergico_proteina_vaca_lactosa_soja",
+    "items": [
+      "Crema de zanahoria y calabaza",
+      "Tortilla francesa.",
+      "Ensalada de lechuga, tomate y manzana",
+      "Fruta de temporada"
+    ],
+    "is_holiday": false,
+    "holiday_description": null,
+    "recommended_dinner": null
+  },
+  {
     "menu_id": "base_20261204",
     "date": "2026-12-04",
     "menu_type": "base",
@@ -278,9 +337,9 @@
     "recommended_dinner": null
   },
   {
-    "menu_id": "celiaco_sin_legumbres_20261204",
+    "menu_id": "celiaco_20261204",
     "date": "2026-12-04",
-    "menu_type": "celiaco_sin_legumbres",
+    "menu_type": "celiaco",
     "items": [
       "Crema de zanahoria y calabaza",
       "Tortilla francesa.",
@@ -343,6 +402,15 @@
     "recommended_dinner": null
   },
   {
+    "menu_id": "alergico_proteina_vaca_lactosa_soja_20261207",
+    "date": "2026-12-07",
+    "menu_type": "alergico_proteina_vaca_lactosa_soja",
+    "items": [],
+    "is_holiday": true,
+    "holiday_description": "FESTIVO",
+    "recommended_dinner": null
+  },
+  {
     "menu_id": "base_20261207",
     "date": "2026-12-07",
     "menu_type": "base",
@@ -352,9 +420,9 @@
     "recommended_dinner": null
   },
   {
-    "menu_id": "celiaco_sin_legumbres_20261207",
+    "menu_id": "celiaco_20261207",
     "date": "2026-12-07",
-    "menu_type": "celiaco_sin_legumbres",
+    "menu_type": "celiaco",
     "items": [],
     "is_holiday": true,
     "holiday_description": "FESTIVO",
@@ -397,6 +465,15 @@
     "recommended_dinner": null
   },
   {
+    "menu_id": "alergico_proteina_vaca_lactosa_soja_20261208",
+    "date": "2026-12-08",
+    "menu_type": "alergico_proteina_vaca_lactosa_soja",
+    "items": [],
+    "is_holiday": true,
+    "holiday_description": "FESTIVO",
+    "recommended_dinner": null
+  },
+  {
     "menu_id": "base_20261208",
     "date": "2026-12-08",
     "menu_type": "base",
@@ -406,9 +483,9 @@
     "recommended_dinner": null
   },
   {
-    "menu_id": "celiaco_sin_legumbres_20261208",
+    "menu_id": "celiaco_20261208",
     "date": "2026-12-08",
-    "menu_type": "celiaco_sin_legumbres",
+    "menu_type": "celiaco",
     "items": [],
     "is_holiday": true,
     "holiday_description": "FESTIVO",
@@ -456,6 +533,20 @@
     "recommended_dinner": null
   },
   {
+    "menu_id": "alergico_proteina_vaca_lactosa_soja_20261209",
+    "date": "2026-12-09",
+    "menu_type": "alergico_proteina_vaca_lactosa_soja",
+    "items": [
+      "Arroz con salsa de tomate",
+      "Tortilla francesa",
+      "Ensalada de lechuga, tomate y maíz",
+      "Fruta de temporada"
+    ],
+    "is_holiday": false,
+    "holiday_description": null,
+    "recommended_dinner": null
+  },
+  {
     "menu_id": "base_20261209",
     "date": "2026-12-09",
     "menu_type": "base",
@@ -470,9 +561,9 @@
     "recommended_dinner": null
   },
   {
-    "menu_id": "celiaco_sin_legumbres_20261209",
+    "menu_id": "celiaco_20261209",
     "date": "2026-12-09",
-    "menu_type": "celiaco_sin_legumbres",
+    "menu_type": "celiaco",
     "items": [
       "Pasta sin gluten con salsa de tomate y queso",
       "Tortilla francesa",
@@ -540,12 +631,13 @@
     "recommended_dinner": null
   },
   {
-    "menu_id": "base_20261210",
+    "menu_id": "alergico_proteina_vaca_lactosa_soja_20261210",
     "date": "2026-12-10",
-    "menu_type": "base",
+    "menu_type": "alergico_proteina_vaca_lactosa_soja",
     "items": [
-      "Lentejas con chorizo",
-      "Merluza a la plancha con salsa verde Ensalada de tomate y zanahoria",
+      "Lentejas con patatas y verdura",
+      "Merluza a la plancha con salsa verde",
+      "Ensalada de tomate y zanahoria",
       "Fruta de temporada"
     ],
     "is_holiday": false,
@@ -553,9 +645,23 @@
     "recommended_dinner": null
   },
   {
-    "menu_id": "celiaco_sin_legumbres_20261210",
+    "menu_id": "base_20261210",
     "date": "2026-12-10",
-    "menu_type": "celiaco_sin_legumbres",
+    "menu_type": "base",
+    "items": [
+      "Lentejas con chorizo",
+      "Merluza a la plancha con salsa verde",
+      "Ensalada de tomate y zanahoria",
+      "Fruta de temporada"
+    ],
+    "is_holiday": false,
+    "holiday_description": null,
+    "recommended_dinner": null
+  },
+  {
+    "menu_id": "celiaco_20261210",
+    "date": "2026-12-10",
+    "menu_type": "celiaco",
     "items": [
       "Guiso de patata y chorizo",
       "Merluza a la plancha con salsa verde",
@@ -623,6 +729,20 @@
     "recommended_dinner": null
   },
   {
+    "menu_id": "alergico_proteina_vaca_lactosa_soja_20261211",
+    "date": "2026-12-11",
+    "menu_type": "alergico_proteina_vaca_lactosa_soja",
+    "items": [
+      "Arroz caldoso con pescado",
+      "Lomo con salsa de tomate",
+      "Ensalada de lechuga, tomate y aceitunas.",
+      "Fruta de temporada"
+    ],
+    "is_holiday": false,
+    "holiday_description": null,
+    "recommended_dinner": null
+  },
+  {
     "menu_id": "base_20261211",
     "date": "2026-12-11",
     "menu_type": "base",
@@ -638,9 +758,9 @@
     "recommended_dinner": null
   },
   {
-    "menu_id": "celiaco_sin_legumbres_20261211",
+    "menu_id": "celiaco_20261211",
     "date": "2026-12-11",
-    "menu_type": "celiaco_sin_legumbres",
+    "menu_type": "celiaco",
     "items": [
       "Arroz caldoso con pescado",
       "Lomo con salsa de tomate",
@@ -708,12 +828,13 @@
     "recommended_dinner": null
   },
   {
-    "menu_id": "base_20261214",
+    "menu_id": "alergico_proteina_vaca_lactosa_soja_20261214",
     "date": "2026-12-14",
-    "menu_type": "base",
+    "menu_type": "alergico_proteina_vaca_lactosa_soja",
     "items": [
-      "Espaguettis integrales con salsa carbonara",
-      "Salmón al horno Ensalada de lechuga, zanahoria y maíz",
+      "Arroz con salsa de tomate",
+      "Salmón al horno",
+      "Ensalada de lechuga, zanahoria y maíz",
       "Fruta de temporada"
     ],
     "is_holiday": false,
@@ -721,9 +842,23 @@
     "recommended_dinner": null
   },
   {
-    "menu_id": "celiaco_sin_legumbres_20261214",
+    "menu_id": "base_20261214",
     "date": "2026-12-14",
-    "menu_type": "celiaco_sin_legumbres",
+    "menu_type": "base",
+    "items": [
+      "Espaguettis integrales con salsa carbonara",
+      "Salmón al horno",
+      "Ensalada de lechuga, zanahoria y maíz",
+      "Fruta de temporada"
+    ],
+    "is_holiday": false,
+    "holiday_description": null,
+    "recommended_dinner": null
+  },
+  {
+    "menu_id": "celiaco_20261214",
+    "date": "2026-12-14",
+    "menu_type": "celiaco",
     "items": [
       "Pasta sin gluten con salsa carbonara",
       "Salmón al horno",
@@ -790,6 +925,19 @@
     "recommended_dinner": null
   },
   {
+    "menu_id": "alergico_proteina_vaca_lactosa_soja_20261215",
+    "date": "2026-12-15",
+    "menu_type": "alergico_proteina_vaca_lactosa_soja",
+    "items": [
+      "Potaje de garbanzos con verduras",
+      "Hamburguesa de pollo al horno con patatas fritas",
+      "Fruta de temporada"
+    ],
+    "is_holiday": false,
+    "holiday_description": null,
+    "recommended_dinner": null
+  },
+  {
     "menu_id": "base_20261215",
     "date": "2026-12-15",
     "menu_type": "base",
@@ -803,9 +951,9 @@
     "recommended_dinner": null
   },
   {
-    "menu_id": "celiaco_sin_legumbres_20261215",
+    "menu_id": "celiaco_20261215",
     "date": "2026-12-15",
-    "menu_type": "celiaco_sin_legumbres",
+    "menu_type": "celiaco",
     "items": [
       "Potaje de garbanzos con verduras",
       "Hamburguesa al horno con patatas fritas",
@@ -869,12 +1017,27 @@
     "recommended_dinner": null
   },
   {
+    "menu_id": "alergico_proteina_vaca_lactosa_soja_20261216",
+    "date": "2026-12-16",
+    "menu_type": "alergico_proteina_vaca_lactosa_soja",
+    "items": [
+      "Arroz con salsa de tomate",
+      "Tortilla de patatas",
+      "Ensalada de lechuga, tomate y atún",
+      "Fruta de temporada"
+    ],
+    "is_holiday": false,
+    "holiday_description": null,
+    "recommended_dinner": null
+  },
+  {
     "menu_id": "base_20261216",
     "date": "2026-12-16",
     "menu_type": "base",
     "items": [
       "Arroz con salsa de tomate",
-      "Tortilla de patatas Ensalada de lechuga, tomate y atún",
+      "Tortilla de patatas",
+      "Ensalada de lechuga, tomate y atún",
       "Yogur"
     ],
     "is_holiday": false,
@@ -882,9 +1045,9 @@
     "recommended_dinner": null
   },
   {
-    "menu_id": "celiaco_sin_legumbres_20261216",
+    "menu_id": "celiaco_20261216",
     "date": "2026-12-16",
-    "menu_type": "celiaco_sin_legumbres",
+    "menu_type": "celiaco",
     "items": [
       "Arroz con salsa de tomate",
       "Tortilla de patatas",
@@ -952,12 +1115,13 @@
     "recommended_dinner": null
   },
   {
-    "menu_id": "base_20261217",
+    "menu_id": "alergico_proteina_vaca_lactosa_soja_20261217",
     "date": "2026-12-17",
-    "menu_type": "base",
+    "menu_type": "alergico_proteina_vaca_lactosa_soja",
     "items": [
       "Crema de zanahoria y calabaza",
-      "Abadejo al horno con limón Ensalada de lechuga y remolacha",
+      "Abadejo al horno con limón",
+      "Ensalada de lechuga y remolacha",
       "Fruta de temporada"
     ],
     "is_holiday": false,
@@ -965,9 +1129,23 @@
     "recommended_dinner": null
   },
   {
-    "menu_id": "celiaco_sin_legumbres_20261217",
+    "menu_id": "base_20261217",
     "date": "2026-12-17",
-    "menu_type": "celiaco_sin_legumbres",
+    "menu_type": "base",
+    "items": [
+      "Crema de zanahoria y calabaza",
+      "Abadejo al horno con limón",
+      "Ensalada de lechuga y remolacha",
+      "Fruta de temporada"
+    ],
+    "is_holiday": false,
+    "holiday_description": null,
+    "recommended_dinner": null
+  },
+  {
+    "menu_id": "celiaco_20261217",
+    "date": "2026-12-17",
+    "menu_type": "celiaco",
     "items": [
       "Crema de zanahoria y calabaza",
       "Abadejo al horno con limón",
@@ -1025,9 +1203,23 @@
     "date": "2026-12-18",
     "menu_type": "alergico_huevo",
     "items": [
-      "Crema de verduras con galletas saladas",
-      "Panini con boloñesa vegetal (con soja texturizada)",
-      "Ensalada de lechuga, tomate y queso fresco",
+      "Guisado de magro con patatas",
+      "Tosta de pan con hummus de garbanzos",
+      "Ensalada de lechuga, tomate y remolacha",
+      "Yogur"
+    ],
+    "is_holiday": false,
+    "holiday_description": null,
+    "recommended_dinner": null
+  },
+  {
+    "menu_id": "alergico_proteina_vaca_lactosa_soja_20261218",
+    "date": "2026-12-18",
+    "menu_type": "alergico_proteina_vaca_lactosa_soja",
+    "items": [
+      "Guisado de magro con patatas",
+      "Tosta de pan sin gluten con hummus de garbanzos",
+      "Ensalada de lechuga, tomate y remolacha",
       "Fruta de temporada"
     ],
     "is_holiday": false,
@@ -1039,22 +1231,22 @@
     "date": "2026-12-18",
     "menu_type": "base",
     "items": [
-      "Crema de verduras con galletas saladas",
-      "Milhojas con boloñesa vegetal (con soja texturizada)",
-      "Ensalada de lechuga, tomate y queso fresco",
-      "Fruta de temporada"
+      "Guisado de magro con patatas",
+      "Picos con hummus de garbanzos",
+      "Ensalada de lechuga, tomate y remolacha",
+      "Yogur"
     ],
     "is_holiday": false,
     "holiday_description": null,
     "recommended_dinner": null
   },
   {
-    "menu_id": "celiaco_sin_legumbres_20261218",
+    "menu_id": "celiaco_20261218",
     "date": "2026-12-18",
-    "menu_type": "celiaco_sin_legumbres",
+    "menu_type": "celiaco",
     "items": [
-      "Crema de verduras",
-      "Panini sin gluten con boloñesa vegetal (con soja texturizada)",
+      "Guisado de magro con patatas",
+      "Tosta de pan sin gluten con hummus de garbanzos",
       "Ensalada de lechuga, tomate y queso fresco",
       "Fruta de temporada"
     ],
@@ -1067,9 +1259,9 @@
     "date": "2026-12-18",
     "menu_type": "sin_lactosa",
     "items": [
-      "Crema de verduras con galletas saladas",
-      "Milhojas con boloñesa vegetal (con soja texturizada)",
-      "Ensalada de lechuga y tomate",
+      "Guisado de magro con patatas",
+      "Tosta de pan con hummus de garbanzos",
+      "Ensalada de lechuga, tomate y remolacha",
       "Fruta de temporada"
     ],
     "is_holiday": false,
@@ -1081,10 +1273,10 @@
     "date": "2026-12-18",
     "menu_type": "sin_legumbres",
     "items": [
-      "Crema de verduras con galletas saladas",
-      "Tosta de pan sin gluten con atún y tomate",
-      "Ensalada de lechuga, tomate y queso fresco",
-      "Fruta de temporada"
+      "Guisado de magro con patatas",
+      "Tosta de pan sin gluten con jamón serrano",
+      "Ensalada de lechuga, tomate y remolacha",
+      "Yogur"
     ],
     "is_holiday": false,
     "holiday_description": null,
@@ -1095,10 +1287,10 @@
     "date": "2026-12-18",
     "menu_type": "sin_pescado",
     "items": [
-      "Crema de verduras con galletas saladas",
-      "Milhojas con boloñesa vegetal (con soja texturizada)",
-      "Ensalada de lechuga, tomate y queso fresco",
-      "Fruta de temporada"
+      "Guisado de magro con patatas",
+      "Picos con hummus de garbanzos",
+      "Ensalada de lechuga, tomate y remolacha",
+      "Yogur"
     ],
     "is_holiday": false,
     "holiday_description": null,
@@ -1119,12 +1311,13 @@
     "recommended_dinner": null
   },
   {
-    "menu_id": "base_20261221",
+    "menu_id": "alergico_proteina_vaca_lactosa_soja_20261221",
     "date": "2026-12-21",
-    "menu_type": "base",
+    "menu_type": "alergico_proteina_vaca_lactosa_soja",
     "items": [
-      "Macarrones integrales con atún, tomate y queso",
-      "Merluza con salsa mery Ensalada de lechuga, tomate y huevo duro",
+      "Arroz con atún y tomate",
+      "Merluza con salsa mery",
+      "Ensalada de lechuga, tomate y huevo duro",
       "Fruta de temporada"
     ],
     "is_holiday": false,
@@ -1132,9 +1325,23 @@
     "recommended_dinner": null
   },
   {
-    "menu_id": "celiaco_sin_legumbres_20261221",
+    "menu_id": "base_20261221",
     "date": "2026-12-21",
-    "menu_type": "celiaco_sin_legumbres",
+    "menu_type": "base",
+    "items": [
+      "Macarrones integrales con atún, tomate y queso",
+      "Merluza con salsa mery",
+      "Ensalada de lechuga, tomate y huevo duro",
+      "Fruta de temporada"
+    ],
+    "is_holiday": false,
+    "holiday_description": null,
+    "recommended_dinner": null
+  },
+  {
+    "menu_id": "celiaco_20261221",
+    "date": "2026-12-21",
+    "menu_type": "celiaco",
     "items": [
       "Pasta sin gluten con atún, tomate y queso",
       "Merluza con salsa mery",
@@ -1192,10 +1399,24 @@
     "date": "2026-12-22",
     "menu_type": "alergico_huevo",
     "items": [
-      "Guisado de magro con patatas",
-      "Tosta de pan con hummus de garbanzos",
-      "Ensalada de lechuga, tomate y remolacha",
-      "Yogur"
+      "Crema de verduras con galletas saladas",
+      "Panini con boloñesa vegetal (con soja texturizada)",
+      "Ensalada de lechuga, tomate y queso fresco",
+      "Fruta de temporada"
+    ],
+    "is_holiday": false,
+    "holiday_description": null,
+    "recommended_dinner": null
+  },
+  {
+    "menu_id": "alergico_proteina_vaca_lactosa_soja_20261222",
+    "date": "2026-12-22",
+    "menu_type": "alergico_proteina_vaca_lactosa_soja",
+    "items": [
+      "Crema de verduras",
+      "Tosta de pan sin gluten con atún y tomate",
+      "Ensalada de lechuga y tomate",
+      "Fruta de temporada"
     ],
     "is_holiday": false,
     "holiday_description": null,
@@ -1206,22 +1427,23 @@
     "date": "2026-12-22",
     "menu_type": "base",
     "items": [
-      "Guisado de magro con patatas",
-      "Picos con hummus de garbanzos",
-      "Ensalada de lechuga, tomate y remolacha",
-      "Yogur"
+      "Crema de verduras con galletas saladas",
+      "Milhojas con boloñesa vegetal (con soja texturizada)",
+      "Ensalada de lechuga, tomate y queso fresco",
+      "Fruta de temporada"
     ],
     "is_holiday": false,
     "holiday_description": null,
     "recommended_dinner": null
   },
   {
-    "menu_id": "celiaco_sin_legumbres_20261222",
+    "menu_id": "celiaco_20261222",
     "date": "2026-12-22",
-    "menu_type": "celiaco_sin_legumbres",
+    "menu_type": "celiaco",
     "items": [
-      "Guisado de magro con patatas",
-      "Tosta de pan sin gluten con hummus de garbanzos",
+      "Crema de verduras",
+      "Panini sin gluten con boloñesa vegetal",
+      "(con soja texturizada)",
       "Ensalada de lechuga, tomate y remolacha",
       "Yogur"
     ],
@@ -1234,9 +1456,9 @@
     "date": "2026-12-22",
     "menu_type": "sin_lactosa",
     "items": [
-      "Guisado de magro con patatas",
-      "Tosta de pan con hummus de garbanzos",
-      "Ensalada de lechuga, tomate y remolacha",
+      "Crema de verduras con galletas saladas",
+      "Milhojas con boloñesa vegetal (con soja texturizada)",
+      "Ensalada de lechuga y tomate",
       "Fruta de temporada"
     ],
     "is_holiday": false,
@@ -1248,10 +1470,10 @@
     "date": "2026-12-22",
     "menu_type": "sin_legumbres",
     "items": [
-      "Guisado de magro con patatas",
-      "Tosta de pan sin gluten con jamón serrano",
-      "Ensalada de lechuga, tomate y remolacha",
-      "Yogur"
+      "Crema de verduras con galletas saladas",
+      "Tosta de pan sin gluten con atún y tomate",
+      "Ensalada de lechuga, tomate y queso fresco",
+      "Fruta de temporada"
     ],
     "is_holiday": false,
     "holiday_description": null,
@@ -1262,10 +1484,10 @@
     "date": "2026-12-22",
     "menu_type": "sin_pescado",
     "items": [
-      "Guisado de magro con patatas",
-      "Picos con hummus de garbanzos",
-      "Ensalada de lechuga, tomate y remolacha",
-      "Yogur"
+      "Crema de verduras con galletas saladas",
+      "Milhojas con boloñesa vegetal (con soja texturizada)",
+      "Ensalada de lechuga, tomate y queso fresco",
+      "Fruta de temporada"
     ],
     "is_holiday": false,
     "holiday_description": null,
@@ -1285,6 +1507,19 @@
     "recommended_dinner": null
   },
   {
+    "menu_id": "alergico_proteina_vaca_lactosa_soja_20261223",
+    "date": "2026-12-23",
+    "menu_type": "alergico_proteina_vaca_lactosa_soja",
+    "items": [
+      "Arroz al horno (sin morcilla)",
+      "Ensalada de lechuga atún, tomate, aceitunas y huevo duro",
+      "Fruta y dulce navideño sin lactosa"
+    ],
+    "is_holiday": false,
+    "holiday_description": null,
+    "recommended_dinner": null
+  },
+  {
     "menu_id": "base_20261223",
     "date": "2026-12-23",
     "menu_type": "base",
@@ -1298,9 +1533,9 @@
     "recommended_dinner": null
   },
   {
-    "menu_id": "celiaco_sin_legumbres_20261223",
+    "menu_id": "celiaco_20261223",
     "date": "2026-12-23",
-    "menu_type": "celiaco_sin_legumbres",
+    "menu_type": "celiaco",
     "items": [
       "Arroz al horno",
       "Ensalada de lechuga atún, tomate, aceitunas y huevo duro",
@@ -1359,6 +1594,15 @@
     "recommended_dinner": null
   },
   {
+    "menu_id": "alergico_proteina_vaca_lactosa_soja_20261224",
+    "date": "2026-12-24",
+    "menu_type": "alergico_proteina_vaca_lactosa_soja",
+    "items": [],
+    "is_holiday": true,
+    "holiday_description": "VACACIONES",
+    "recommended_dinner": null
+  },
+  {
     "menu_id": "base_20261224",
     "date": "2026-12-24",
     "menu_type": "base",
@@ -1368,9 +1612,36 @@
     "recommended_dinner": null
   },
   {
-    "menu_id": "celiaco_sin_legumbres_20261224",
+    "menu_id": "celiaco_20261224",
     "date": "2026-12-24",
-    "menu_type": "celiaco_sin_legumbres",
+    "menu_type": "celiaco",
+    "items": [],
+    "is_holiday": true,
+    "holiday_description": "VACACIONES",
+    "recommended_dinner": null
+  },
+  {
+    "menu_id": "sin_lactosa_20261224",
+    "date": "2026-12-24",
+    "menu_type": "sin_lactosa",
+    "items": [],
+    "is_holiday": true,
+    "holiday_description": "VACACIONES",
+    "recommended_dinner": null
+  },
+  {
+    "menu_id": "sin_legumbres_20261224",
+    "date": "2026-12-24",
+    "menu_type": "sin_legumbres",
+    "items": [],
+    "is_holiday": true,
+    "holiday_description": "VACACIONES",
+    "recommended_dinner": null
+  },
+  {
+    "menu_id": "sin_pescado_20261224",
+    "date": "2026-12-24",
+    "menu_type": "sin_pescado",
     "items": [],
     "is_holiday": true,
     "holiday_description": "VACACIONES",
@@ -1386,6 +1657,15 @@
     "recommended_dinner": null
   },
   {
+    "menu_id": "alergico_proteina_vaca_lactosa_soja_20261225",
+    "date": "2026-12-25",
+    "menu_type": "alergico_proteina_vaca_lactosa_soja",
+    "items": [],
+    "is_holiday": true,
+    "holiday_description": "VACACIONES",
+    "recommended_dinner": null
+  },
+  {
     "menu_id": "base_20261225",
     "date": "2026-12-25",
     "menu_type": "base",
@@ -1395,9 +1675,36 @@
     "recommended_dinner": null
   },
   {
-    "menu_id": "celiaco_sin_legumbres_20261225",
+    "menu_id": "celiaco_20261225",
     "date": "2026-12-25",
-    "menu_type": "celiaco_sin_legumbres",
+    "menu_type": "celiaco",
+    "items": [],
+    "is_holiday": true,
+    "holiday_description": "VACACIONES",
+    "recommended_dinner": null
+  },
+  {
+    "menu_id": "sin_lactosa_20261225",
+    "date": "2026-12-25",
+    "menu_type": "sin_lactosa",
+    "items": [],
+    "is_holiday": true,
+    "holiday_description": "VACACIONES",
+    "recommended_dinner": null
+  },
+  {
+    "menu_id": "sin_legumbres_20261225",
+    "date": "2026-12-25",
+    "menu_type": "sin_legumbres",
+    "items": [],
+    "is_holiday": true,
+    "holiday_description": "VACACIONES",
+    "recommended_dinner": null
+  },
+  {
+    "menu_id": "sin_pescado_20261225",
+    "date": "2026-12-25",
+    "menu_type": "sin_pescado",
     "items": [],
     "is_holiday": true,
     "holiday_description": "VACACIONES",

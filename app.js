@@ -6,6 +6,8 @@ const TYPE_LABELS = {
   base: "Menú general",
   infantil: "Infantil",
   sin_lactosa: "Sin lactosa",
+  sin_legumbres: "Sin legumbres",
+  sin_pescado: "Sin pescado",
   celiaco: "Celíaco",
   celiaco_sin_legumbres: "Celíaco · sin legumbres",
   alergico_huevo: "Alergia al huevo",
@@ -13,7 +15,7 @@ const TYPE_LABELS = {
   alergico_proteina_vaca_lactosa_soja: "Alergia a proteína de vaca, lactosa y soja"
 };
 
-const TYPE_ICONS = { base: "G", infantil: "I", sin_lactosa: "SL", celiaco: "C", celiaco_sin_legumbres: "CL", alergico_huevo: "H", alergico_proteina_vaca_huevo: "VH", alergico_proteina_vaca_lactosa_soja: "VLS" };
+const TYPE_ICONS = { base: "G", infantil: "I", sin_lactosa: "SL", sin_legumbres: "SG", sin_pescado: "SP", celiaco: "C", celiaco_sin_legumbres: "CL", alergico_huevo: "H", alergico_proteina_vaca_huevo: "VH", alergico_proteina_vaca_lactosa_soja: "VLS" };
 
 const $ = (selector) => document.querySelector(selector);
 const dateKey = (date) => `${date.getFullYear()}-${String(date.getMonth() + 1).padStart(2, "0")}-${String(date.getDate()).padStart(2, "0")}`;
